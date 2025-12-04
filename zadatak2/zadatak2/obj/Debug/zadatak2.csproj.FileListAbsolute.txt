@@ -1,0 +1,8 @@
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\bin\Debug\zadatak2.exe.config
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\bin\Debug\zadatak2.exe
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\bin\Debug\zadatak2.pdb
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\obj\Debug\zadatak2.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\obj\Debug\zadatak2.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\obj\Debug\zadatak2.exe
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\obj\Debug\zadatak2.pdb
+C:\Users\Ucenik\source\repos\zadatak2\zadatak2\obj\Debug\zadatak2.exe.config
